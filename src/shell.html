@@ -380,7 +380,9 @@ small{font-size:clamp(11px,1vw,19px);letter-spacing:.15em;color:#fff;text-transf
  #hud #map{max-height:20vh;object-fit:contain}
  #garage{scrollbar-width:thin}
  #hud #call{font-size:13px;white-space:nowrap}
- #progress{width:51%}
+ #stats small{display:block;line-height:1.2}
+ #progress{width:51%;top:max(11%,calc(2% + 57px))}
+ #hud:not(.roam) #call{top:max(19%,calc(2% + 96px))}
  #cloudStatus{top:auto;bottom:9%}
 }
 @media(max-width:355px){
