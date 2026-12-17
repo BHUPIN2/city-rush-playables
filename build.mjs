@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import {build} from 'esbuild'
 import {execFileSync} from 'node:child_process'
-const read=path=>fs.readFileSync(path,'utf8')
+const read=path=>fs.readFileSync(path,'utf8').replace(/\r\n/g,'\n')
 const compile=async entry=>(await build({entryPoints:[entry],bundle:true,write:false,minify:true,
   charset:'utf8',target:'es2020',format:'iife',legalComments:'inline'})).outputFiles[0].text
 let font=''
